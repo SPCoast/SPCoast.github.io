@@ -23,6 +23,9 @@ datasheets:
 - name: Diode-BAT54-Schottky-HuaXuanYang
   view: https://github.com/plocher/SPCoast-inventory/blob/main/datasheets/Diode-BAT54-Schottky-HuaXuanYang.pdf
   download: https://raw.githubusercontent.com/plocher/SPCoast-inventory/main/datasheets/Diode-BAT54-Schottky-HuaXuanYang.pdf
+- name: LED-Blue-XingLight-XL-1608UBC-04
+  view: https://github.com/plocher/SPCoast-inventory/blob/main/datasheets/LED-Blue-XingLight-XL-1608UBC-04.pdf
+  download: https://raw.githubusercontent.com/plocher/SPCoast-inventory/main/datasheets/LED-Blue-XingLight-XL-1608UBC-04.pdf
 - name: LED-Green-XingLight-XL-1608UGC-04
   view: https://github.com/plocher/SPCoast-inventory/blob/main/datasheets/LED-Green-XingLight-XL-1608UGC-04.pdf
   download: https://raw.githubusercontent.com/plocher/SPCoast-inventory/main/datasheets/LED-Green-XingLight-XL-1608UGC-04.pdf

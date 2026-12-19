@@ -5,6 +5,9 @@ datasheets:
 - name: Cap-AluminumElectrolytic-Nichicon-UCD-series
   view: https://github.com/plocher/SPCoast-inventory/blob/main/datasheets/Cap-AluminumElectrolytic-Nichicon-UCD-series.pdf
   download: https://raw.githubusercontent.com/plocher/SPCoast-inventory/main/datasheets/Cap-AluminumElectrolytic-Nichicon-UCD-series.pdf
+- name: Cap-CER-YAGEO-NPO-series
+  view: https://github.com/plocher/SPCoast-inventory/blob/main/datasheets/Cap-CER-YAGEO-NPO-series.pdf
+  download: https://raw.githubusercontent.com/plocher/SPCoast-inventory/main/datasheets/Cap-CER-YAGEO-NPO-series.pdf
 - name: Cap-MLCC-CalChip-GMC-series
   view: https://github.com/plocher/SPCoast-inventory/blob/main/datasheets/Cap-MLCC-CalChip-GMC-series.pdf
   download: https://raw.githubusercontent.com/plocher/SPCoast-inventory/main/datasheets/Cap-MLCC-CalChip-GMC-series.pdf
